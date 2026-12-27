@@ -1,0 +1,22 @@
+{
+  "name": "b2b-video-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A reusable Remotion studio for producing B2B educational videos.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:style-preview": "remotion render src/index.ts StylePreview out/style-preview.mp4",
+    "upgrade:remotion": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "remotion": "4.0.551",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/node": "22.19.3",
+    "typescript": "5.9.3"
+  }
+}
