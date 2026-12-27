@@ -32,13 +32,13 @@ The approved WAV is not committed to this repository yet. Place the approved 24 
 
 `public/video-001/narration.wav`
 
-The current composition is a visual implementation and does not yet embed the WAV. Add the asset and wire it to the composition before final rendering.
+The composition now plays the WAV through Remotion's `Audio` component. The audio binary itself is not committed yet; add the asset at the path above so Remotion can resolve it.
 
 ## Current status
 
 - Visual composition: implemented in `Video.tsx`.
 - Remotion registration: `Video001` in `src/Root.tsx`.
-- Phrase-level timing: based on the approved 37.16-second narration.
+- Phrase-level timing: based on the approved 37.16-second narration; the composition duration is 1,115 frames.
 - Word-level alignment: pending a real forced-alignment pass.
-- Audio integration: pending the WAV asset in the repository.
+- Audio integration: implemented in `Video.tsx`; the WAV asset still needs to be added at `public/video-001/narration.wav`.
 - Render: not run; requires explicit user authorization.
