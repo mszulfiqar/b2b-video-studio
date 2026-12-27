@@ -1,20 +1,44 @@
-# Video 001 — Style Preview
-
-This is a temporary visual test for the shared design direction, not the first finished client-facing video.
+# Video 001 — Your Missed Calls Are Costing You Jobs
 
 ## Composition
 
-- ID: `StylePreview`
+- ID: `Video001`
 - Format: 1080 × 1920 (vertical 9:16)
 - Frame rate: 30 fps
-- Duration: 10 seconds
+- Duration: 1,115 frames (37.16 seconds)
+- Narration: approved Deepgram Aura-2 Draco recording
+- Music / SFX / burned-in captions: none
 
-## Current visual system
+## Visual direction
 
-- Warm off-white and charcoal palette
-- Vivid green highlight color
-- Large editorial typography
-- Animated content cards
-- No mascot or cartoon character
+Bold editorial typography with a polished SaaS/product-explainer language. The scenes use custom-built interface graphics and typography rather than stock footage. The palette uses deep forest charcoal, warm off-white, and lime accents.
 
-Replace the sample copy and scenes after the first video brief and script are approved.
+## Scene sequence
+
+1. Missed calls are costing you jobs; establish the after-hours no-heat situation.
+2. The homeowner calls; nobody answers.
+3. The homeowner moves to the next HVAC company in search results.
+4. The competitor answers, books the visit, and gets the job.
+5. The call log records the missed call but cannot show the job the company may have lost.
+6. The AI CSR answers.
+7. Customer details are captured and the service visit is booked.
+8. Comment “DEMO” CTA.
+
+The sequence uses the approved phrase-level beat boundaries. Word-level forced-alignment data has not yet been generated, so individual word animations are not claimed to be sample-accurate.
+
+## Required narration asset
+
+The approved WAV is not committed to this repository yet. Place the approved 24 kHz mono recording at:
+
+`public/video-001/narration.wav`
+
+The current composition is a visual implementation and does not yet embed the WAV. Add the asset and wire it to the composition before final rendering.
+
+## Current status
+
+- Visual composition: implemented in `Video.tsx`.
+- Remotion registration: `Video001` in `src/Root.tsx`.
+- Phrase-level timing: based on the approved 37.16-second narration.
+- Word-level alignment: pending a real forced-alignment pass.
+- Audio integration: pending the WAV asset in the repository.
+- Render: not run; requires explicit user authorization.
