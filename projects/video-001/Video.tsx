@@ -94,7 +94,7 @@ const BrowserVisual: React.FC<{frame: number}> = ({frame}) => (
     <div style={{height: 560, width: '100%', overflow: 'hidden', borderRadius: 26, background: '#FFFFFF', border: '2px solid #E4E5DC', boxShadow: '0 22px 60px rgba(23,23,23,.10)'}}>
       <div style={{height: 64, background: '#ECEDE8', display: 'flex', alignItems: 'center', padding: '0 26px', gap: 11}}>
         {['#F18A75', '#E9C45C', '#82C58A'].map((c) => <div key={c} style={{width: 14, height: 14, borderRadius: 20, background: c}} />)}
-        <div style={{marginLeft: 14, height: 32, borderRadius: 8, background: '#FFFFFF', flex: 1, padding: '4px 16px', ...label, fontSize: 30, fontWeight: 500, color: '#92948B'}}>yourcompany.com</div>
+        <div style={{marginLeft: 14, height: 44, borderRadius: 8, background: '#FFFFFF', flex: 1, padding: '0 16px', ...label, fontSize: 30, fontWeight: 500, color: '#92948B'}}>yourcompany.com</div>
       </div>
       <div style={{padding: '42px 48px', display: 'flex', gap: 30, height: 496, boxSizing: 'border-box'}}>
         <div style={{flex: 1}}>
@@ -180,7 +180,7 @@ const ResultVisual: React.FC<{frame: number}> = ({frame}) => (
               <div style={{...cardTitle, color: i === 2 ? theme.colors.ink : theme.colors.background}}>{item.title}</div>
               <span style={{...label, letterSpacing: 0}}>{item.desc}</span>
             </div>
-            {i < 2 && <span style={{fontSize: 36, color: theme.colors.green, fontWeight: 900}}>→</span>}
+            {i < 2 && <span style={{fontSize: 40, color: theme.colors.green, fontWeight: 900}}>→</span>}
           </React.Fragment>
         ))}
       </div>
