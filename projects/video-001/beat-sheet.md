@@ -42,4 +42,4 @@ The boundaries below follow audible pauses/phrase changes in the supplied record
 
 ## Approval gate
 
-This beat sheet is ready for review. Do not implement the final Video 001 composition until the user approves this visual plan. After approval, create the narration asset in the project and produce word-level timing data from a forced alignment/transcription pass before wiring every animation to the audio.
+The user approved the visual direction and requested implementation. The composition is now implemented in `Video.tsx` and registered as `Video001`. Phrase-level boundaries drive the scene sequence. Word-level forced alignment and WAV integration remain pending; do not claim word-accurate synchronization. The approved narration WAV still needs to be placed at `public/video-001/narration.wav`. Do not render until the user explicitly says “render”.
