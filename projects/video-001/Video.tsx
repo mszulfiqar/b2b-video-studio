@@ -1,9 +1,11 @@
 import React from 'react';
 import {
   AbsoluteFill,
+  Audio,
   Easing,
   interpolate,
   Sequence,
+  staticFile,
   useCurrentFrame,
 } from 'remotion';
 
@@ -326,6 +328,7 @@ const CTA: React.FC = () => {
 
 export const Video001: React.FC = () => (
   <AbsoluteFill>
+    <Audio src={staticFile('video-001/narration.wav')} />
     <Sequence from={0} durationInFrames={90}><Hook/></Sequence>
     <Sequence from={90} durationInFrames={95}><Night/></Sequence>
     <Sequence from={185} durationInFrames={92}><MissedCall/></Sequence>
