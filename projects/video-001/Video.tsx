@@ -6,7 +6,6 @@ import {
   Sequence,
   useCurrentFrame,
 } from 'remotion';
-import {theme} from '../../src/styles/theme';
 
 const W = 1080;
 const H = 1920;
@@ -331,23 +330,9 @@ export const Video001: React.FC = () => (
     <Sequence from={185} durationInFrames={92}><Night/></Sequence>
     <Sequence from={277} durationInFrames={130}><MissedCall/></Sequence>
     <Sequence from={407} durationInFrames={138}><SearchNext/></Sequence>
-    <Sequence from={545} durationInFrames={229}><CompetitorWins/></Sequence>
-    <Sequence from={774} durationInFrames={101}><HiddenLoss/></Sequence>
-    <Sequence from={875} durationInFrames={101}><AIAnswer/></Sequence>
-    <Sequence from={976} durationInFrames={139}><BookVisit/></Sequence>
-  </AbsoluteFill>
-);
-
-export const Video001CTA: React.FC = () => (
-  <AbsoluteFill>
-    <Sequence from={0} durationInFrames={185}><Hook/></Sequence>
-    <Sequence from={185} durationInFrames={92}><Night/></Sequence>
-    <Sequence from={277} durationInFrames={130}><MissedCall/></Sequence>
-    <Sequence from={407} durationInFrames={138}><SearchNext/></Sequence>
-    <Sequence from={545} durationInFrames={229}><CompetitorWins/></Sequence>
-    <Sequence from={774} durationInFrames={101}><HiddenLoss/></Sequence>
-    <Sequence from={875} durationInFrames={101}><AIAnswer/></Sequence>
-    <Sequence from={976} durationInFrames={117}><BookVisit/></Sequence>
-    <Sequence from={1093} durationInFrames={22}><CTA/></Sequence>
+    <Sequence from={545} durationInFrames={229}><HiddenLoss/></Sequence>
+    <Sequence from={774} durationInFrames={101}><AIAnswer/></Sequence>
+    <Sequence from={875} durationInFrames={123}><BookVisit/></Sequence>
+    <Sequence from={998} durationInFrames={117}><CTA/></Sequence>
   </AbsoluteFill>
 );
