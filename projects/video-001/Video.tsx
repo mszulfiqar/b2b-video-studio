@@ -100,7 +100,7 @@ const Hook: React.FC = () => {
 const Night: React.FC = () => {
   const f=useCurrentFrame();
   return <AbsoluteFill style={{...base,background:'#E9F0EB',color:C.ink}}>
-    <Brand section="THE CUSTOMER" index="02"/>
+    <Brand section="THE CUSTOMER" index="01"/>
     <div style={{position:'absolute',left:76,top:300,...rise(f)}}>
       <div style={{...eyebrow,color:'#65756B'}}>9:00 PM · WINTER NIGHT</div>
       <div style={{...headline,fontSize:92,marginTop:26}}>THE HOUSE<br/>IS GETTING<br/><span style={{color:'#729D35'}}>COLDER.</span></div>
@@ -128,7 +128,7 @@ const MissedCall: React.FC = () => {
   const f=useCurrentFrame();
   const ring=interpolate(f,[0,12,24,36,48],[0,1,0,1,0],clamp);
   return <AbsoluteFill style={{...base,background:C.paper,color:C.ink}}>
-    <Brand section="NO ANSWER" index="03"/>
+    <Brand section="NO ANSWER" index="02"/>
     <div style={{position:'absolute',left:76,top:300,...rise(f)}}>
       <div style={{...eyebrow,color:'#7A857B'}}>THEY CALL YOUR COMPANY</div>
       <div style={{...headline,fontSize:92,marginTop:25}}>NO ONE<br/><span style={{color:C.red}}>ANSWERS.</span></div>
@@ -151,7 +151,7 @@ const MissedCall: React.FC = () => {
 const SearchNext: React.FC = () => {
   const f=useCurrentFrame();
   return <AbsoluteFill style={{...base,background:'#F0F2EC',color:C.ink}}>
-    <Brand section="THE NEXT OPTION" index="04"/>
+    <Brand section="THE NEXT OPTION" index="03"/>
     <div style={{position:'absolute',left:76,top:290,...rise(f)}}>
       <div style={{...eyebrow,color:'#738074'}}>THE CUSTOMER DOESN'T WAIT</div>
       <div style={{...headline,fontSize:88,marginTop:26}}>THEY CALL<br/>THE NEXT<br/><span style={{color:'#729D35'}}>COMPANY.</span></div>
@@ -184,7 +184,7 @@ const CompetitorWins: React.FC = () => {
   const f=useCurrentFrame();
   const items=[{n:'01',title:'CALL ANSWERED',sub:'A real person picks up.',icon:'☎'},{n:'02',title:'VISIT BOOKED',sub:'The appointment is set.',icon:'▣'},{n:'03',title:'JOB SECURED',sub:'The customer chooses them.',icon:'✓'}];
   return <AbsoluteFill style={{...base,background:C.dark,color:C.paper}}>
-    <Brand dark section="THE OUTCOME" index="05"/>
+    <Brand dark section="THE OUTCOME" index="04"/>
     <div style={{position:'absolute',left:76,top:300,...rise(f)}}>
       <div style={{...eyebrow,color:C.lime}}>WHILE YOU'RE UNAVAILABLE</div>
       <div style={{...headline,fontSize:92,marginTop:24}}>THE OTHER<br/>COMPANY<br/><span style={{color:C.lime}}>GETS THE JOB.</span></div>
@@ -207,7 +207,7 @@ const CompetitorWins: React.FC = () => {
 const HiddenLoss: React.FC = () => {
   const f=useCurrentFrame();
   return <AbsoluteFill style={{...base,background:'#F0F2EC',color:C.ink}}>
-    <Brand section="THE HIDDEN LOSS" index="06"/>
+    <Brand section="THE HIDDEN LOSS" index="05"/>
     <div style={{position:'absolute',left:76,top:280,...rise(f)}}>
       <div style={{...eyebrow,color:'#778279'}}>YOU PAID TO MAKE THE PHONE RING</div>
       <div style={{...headline,fontSize:84,marginTop:24}}>YOUR LOG<br/>SHOWS THE<br/><span style={{color:C.red}}>MISSED CALL.</span></div>
@@ -240,7 +240,7 @@ const AIAnswer: React.FC = () => {
   const f=useCurrentFrame();
   const wave=[0,1,2,3,4,5,6].map((n)=>18+Math.abs(Math.sin((f+n*3)/7))*42);
   return <AbsoluteFill style={{...base,background:C.dark,color:C.paper}}>
-    <Brand dark section="THE SOLUTION" index="07"/>
+    <Brand dark section="THE SOLUTION" index="06"/>
     <div style={{position:'absolute',left:76,top:310,...rise(f)}}>
       <div style={{...eyebrow,color:C.lime}}>WHEN YOUR TEAM CAN'T PICK UP</div>
       <div style={{...headline,fontSize:100,marginTop:26}}>YOUR AI CSR<br/><span style={{color:C.lime}}>ANSWERS.</span></div>
@@ -270,7 +270,7 @@ const BookVisit: React.FC = () => {
   const f=useCurrentFrame();
   const fields=[['CUSTOMER','Jordan Miller'],['SERVICE','No heat · Heating system'],['ADDRESS','Customer address captured']];
   return <AbsoluteFill style={{...base,background:'#EDF2E9',color:C.ink}}>
-    <Brand section="CAPTURE + BOOK" index="08"/>
+    <Brand section="CAPTURE + BOOK" index="07"/>
     <div style={{position:'absolute',left:76,top:280,...rise(f)}}>
       <div style={{...eyebrow,color:'#71816F'}}>FROM CONVERSATION TO CALENDAR</div>
       <div style={{...headline,fontSize:88,marginTop:24}}>DETAILS<br/>CAPTURED.<br/><span style={{color:'#729D35'}}>VISIT BOOKED.</span></div>
@@ -326,10 +326,11 @@ const CTA: React.FC = () => {
 
 export const Video001: React.FC = () => (
   <AbsoluteFill>
-    <Sequence from={0} durationInFrames={185}><Hook/></Sequence>
-    <Sequence from={185} durationInFrames={92}><Night/></Sequence>
-    <Sequence from={277} durationInFrames={130}><MissedCall/></Sequence>
-    <Sequence from={407} durationInFrames={138}><SearchNext/></Sequence>
+    <Sequence from={0} durationInFrames={90}><Hook/></Sequence>
+    <Sequence from={90} durationInFrames={95}><Night/></Sequence>
+    <Sequence from={185} durationInFrames={92}><MissedCall/></Sequence>
+    <Sequence from={277} durationInFrames={130}><SearchNext/></Sequence>
+    <Sequence from={407} durationInFrames={138}><CompetitorWins/></Sequence>
     <Sequence from={545} durationInFrames={229}><HiddenLoss/></Sequence>
     <Sequence from={774} durationInFrames={101}><AIAnswer/></Sequence>
     <Sequence from={875} durationInFrames={123}><BookVisit/></Sequence>
